@@ -1,0 +1,2 @@
+iteration,alpha,q,p_key,S_alpha,m_Bell,S_alpha_minus,n_total,n_key,QBER_physical,QBER_after_preprocessing,H_q_A1_given_B3,f_EC,leak_EC,epsilon_sec,Delta_FS_proxy,epsilon_PA,PA_penalty,proxy_key_length,Lambda_EAT,certified_finite_key_length
+50,0.9055455972821412,0.0113081597580918,0.9714792636813552,2.3714666161091347,,,1000000,971479.2636813552,0.06,0.06995118058712078,0.3657414400109007,1.1,390841.2473235032,1e-10,0.004868454066897771,1e-10,66.43856189774725,141231.81394773457,,
